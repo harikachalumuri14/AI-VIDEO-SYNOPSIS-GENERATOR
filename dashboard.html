@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Video Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>AI Synopsis</h2>
+
+
+<ul>
+
+<li>🏠 Dashboard</li>
+
+<li>🎥 My Videos</li>
+
+<li>📜 History</li>
+
+<li>⚙️ Settings</li>
+
+<li onclick="logout()">🚪 Logout</li>
+
+</ul>
+
+
+</div>
+
+
+
+
+
+<!-- MAIN DASHBOARD -->
+
+
+<div class="main">
+
+
+<h1>Welcome Back 👋</h1>
+
+<p class="tagline">
+Generate AI powered video summaries
+</p>
+
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2 id="videoCount">0</h2>
+
+<p>Videos Uploaded</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2 id="summaryCount">0</h2>
+
+<p>Summaries Created</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="upload-box">
+
+
+<h2>Generate Video Synopsis</h2>
+
+
+<label>Upload Video</label>
+
+
+<input 
+type="file"
+id="videoFile"
+accept="video/*">
+
+
+
+<h3>OR</h3>
+
+
+
+<label>YouTube Video Link</label>
+
+
+<input 
+type="text"
+id="youtubeLink"
+placeholder="Paste YouTube URL here">
+
+
+
+<button onclick="generateSummary()">
+
+Generate AI Summary 🚀
+
+</button>
+
+
+
+
+<div id="result">
+
+Your AI generated synopsis will appear here...
+
+</div>
+<div class="export-box" id="exportBox">
+
+
+<h2>Export Summary As</h2>
+
+
+<button onclick="exportFile('PDF')">
+📄 PDF
+</button>
+
+
+<button onclick="exportFile('WORD')">
+📝 Word
+</button>
+
+
+<button onclick="exportFile('PPT')">
+📊 PPT
+</button>
+
+
+<button onclick="exportFile('TEXT')">
+📋 Text
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="dashboard.js"></script>
+
+
+</body>
+
+</html>
